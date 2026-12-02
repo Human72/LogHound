@@ -1,6 +1,6 @@
 using System;
 using Xunit; // С NuGet, возможно было бы легче
-
+using LogHound.Core;
 namespace LogHound.Tests;
 
 public class LogParserTests
