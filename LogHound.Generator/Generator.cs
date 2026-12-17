@@ -22,7 +22,7 @@ public static class Generator
     => GenerateLogString(ip, time, method, path, status, 512);
     public static string GenerateLogString(string ip, DateTimeOffset time, string method, string path, int status, int length)
     {
-        return $"{ip}\t - - [{time:dd/MMM/yyyy:HH:mm:ss +0300}] \"{method} {path} HTTP/1.1\" {status} {length}";
+        return $"{ip} - - [{time:dd/MMM/yyyy:HH:mm:ss +0300}] \"{method} {path} HTTP/1.1\" {status} {length}";
     }
     public static void WriteLogEntriesToFile(string path, LogEntry[] logEntries)
     {
