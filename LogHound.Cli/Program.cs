@@ -1,4 +1,41 @@
 ﻿using LogHound.Core;
+for (int i = 0; i < args.Length; i++)
+{
+    if(args[i] == "--codes")
+    {
+        string[] check_num = args[i+1].Split(',');
+        for(int j = 0; j < check_num.Length; j++)
+        {
+            if(int.TryParse(check_num[j], out int num) == false)
+            {
+                Console.WriteLine("В параметр --codes было передано не числовое значение");
+                return 1;
+            }
+        }
+        
+    }
+    if(args[i] == "--threshold")
+    {
+        
+            if(int.TryParse(args[i+1], out int num) == false)
+            {
+                Console.WriteLine("В параметр --threshold было передано не числовое значение");
+                return 1;
+            }
+        
+    }
+    if(args[i] == "--window")
+    {
+        
+            if(int.TryParse(args[i+1], out int num) == false)
+            {
+                Console.WriteLine("В параметр --window было передано не числовое значение");
+                return 1;
+            }
+        
+    }
+    
+}
 
 Console.WriteLine("Введите название файла и его расширение:");
 string? file = Console.ReadLine();
